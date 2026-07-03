@@ -53,7 +53,7 @@ We are releasing our first version (**v1**) of the LoRA weights.
 | Model Version  | Base Model | Method | Link |
 |:---------------| :--- | :--- | :--- |
 | **MedSAM3-v1** | SAM3 | LoRA Fine-tuning | [**Download LoRA Weights**](https://huggingface.co/lal-Joey/MedSAM3_v1) |
-| **Med-SAMUS**  | SAM3 | LoRA Fine-tuning | [**Download LoRA Weights**](https://huggingface.co/lal-Joey/MedSAM3_v1) |
+| **Med-SAMUS**  | SAM3 | LoRA Fine-tuning | [**Download LoRA Weights**](https://modelscope.cn/models/ScholarChen20/Med-SAMUS) |
 
 ## 🔗 References
 
@@ -67,17 +67,12 @@ This project is built upon the following excellent open-source projects. Please 
 Follow these steps to run inference on your medical images.
 
 ### 1. Setup
-```python
-# Clone repository
-git clone https://github.com/Joey-S-Liu/MedSAM3.git
-cd MedSAM3
+```bash
+conda create -n sam python=3.10
+conda activate sam
 
 # Install dependencies
-pip install -e .
-
-# Login to Hugging Face
-hf auth login
-# Paste your token when prompted
+pip install -r requirement.txt
 ```
 
 ### 2. Inference Code
